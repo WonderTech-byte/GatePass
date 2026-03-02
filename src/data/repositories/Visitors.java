@@ -1,7 +1,6 @@
 package data.repositories;
 
 
-import data.model.Resident;
 import data.model.Visitor;
 
 import java.util.ArrayList;

@@ -3,50 +3,50 @@ package data.model;
 import java.time.LocalDateTime;
 
 public class GatePass {
-    private String gatePassId;
-    private String residentId;
-    private String visitorId;
-    private String createdAt = LocalDateTime.now().toString();
-    private String expirationDate;
-    private boolean isValid;
+    private Integer gatePassId;
+    private int residentId;
+    private int visitorId;
+    private LocalDateTime createdAt = LocalDateTime.now();
+    private LocalDateTime expirationDate;
+    private boolean isValid = true;
 
-    public String getGatePassId() {
+    public Integer getGatePassId() {
         return gatePassId;
     }
 
-    public void setGatePassId(String gatePassId) {
+    public void setGatePassId(Integer gatePassId) {
         this.gatePassId = gatePassId;
     }
 
-    public String getResidentId() {
+    public int getResidentId() {
         return residentId;
     }
 
-    public void setResidentId(String residentId) {
+    public void setResidentId(int residentId) {
         this.residentId = residentId;
     }
 
-    public String getVisitorId() {
+    public int getVisitorId() {
         return visitorId;
     }
 
-    public void setVisitorId(String visitorId) {
+    public void setVisitorId(int visitorId) {
         this.visitorId = visitorId;
     }
 
-    public String getCreatedAt() {
+    public LocalDateTime getCreatedAt() {
         return createdAt;
     }
 
-    public void setCreatedAt(String createdAt) {
+    public void setCreatedAt(LocalDateTime createdAt) {
         this.createdAt = createdAt;
     }
 
-    public String getExpirationDate() {
+    public LocalDateTime getExpirationDate() {
         return expirationDate;
     }
 
-    public void setExpirationDate(String expirationDate) {
+    public void setExpirationDate(LocalDateTime expirationDate) {
         this.expirationDate = expirationDate;
     }
 
