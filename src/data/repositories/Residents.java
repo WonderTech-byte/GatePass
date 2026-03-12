@@ -8,7 +8,7 @@ import java.util.List;
 public class Residents implements ResidentRepo {
 
     private int numbersOfResidents = 0;
-    private List<Resident> residents = new ArrayList<>();
+    private  static List<Resident> residents = new ArrayList<>();
 
 
     @Override

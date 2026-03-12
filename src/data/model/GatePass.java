@@ -3,12 +3,33 @@ package data.model;
 import java.time.LocalDateTime;
 
 public class GatePass {
+    private String gatePassCose;
+
+
     private Integer gatePassId;
     private int residentId;
     private int visitorId;
+    private String purposeOfVisitation;
     private LocalDateTime createdAt = LocalDateTime.now();
     private LocalDateTime expirationDate;
     private boolean isValid = true;
+
+
+    public String getGatePassCose() {
+        return gatePassCose;
+    }
+
+    public void setGatePassCose(String gatePassCose) {
+        this.gatePassCose = gatePassCose;
+    }
+    public String getPurposeOfVisitation() {
+        return purposeOfVisitation;
+    }
+
+    public void setPurposeOfVisitation(String purposeOfVisitation) {
+        this.purposeOfVisitation = purposeOfVisitation;
+    }
+
 
     public Integer getGatePassId() {
         return gatePassId;
@@ -56,5 +77,8 @@ public class GatePass {
 
     public void setValid(boolean valid) {
         isValid = valid;
+    }
+
+    public void setDuration(int duration) {
     }
 }
